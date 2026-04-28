@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loja Natural</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+<div id="introScreen">
+  <div class="introText">
+    <h1>EssênziaNatural</h1>
+    <p>Sabor e saúde em cada detalhe!</p>
+  </div>
+</div>
+  
+  <header class="top">
+<h1>EssênziaNatural</h1>
+    
+    <button class="cartBtn" id="openCart">🛒 Carrinho (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <main class="container">
+    <section class="filters">
+      <input id="search" placeholder="Buscar produto..." />
+      <select id="category">
+        <option value="all">Todas categorias</option>
+        <option value="tempero">Tempero</option>
+        <option value="chás">Chás</option>
+        <option value="gel">Gel</option>
+        <option value="=capsulados">Capsulados</option>
+      </select>
+    </section>
+
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <!-- Drawer do carrinho -->
+  <aside class="drawer" id="drawer">
+    <div class="drawerHeader">
+      <h2>Seu carrinho</h2>
+      <button class="x" id="closeCart">✕</button>
+    </div>
+
+    <div id="cartItems" class="cartItems"></div>
+
+    <div class="cartFooter">
+      <div class="row">
+        <span>Total</span>
+        <strong id="subtotal">R$ 0,00</strong>
+      </div>
+
+      
+        <label class="label">Endereço</label>
+        <textarea id="address" rows="3" placeholder="Rua, número, bairro..."></textarea>      
+
+      <label class="label">Nome (obrigatório)</label>
+      <input id="customerName" placeholder="Seu nome";> </input>
+
+      <button class="whats" id="whatsBtn">Pedir no WhatsApp</button>
+      <small class="hint">Ao clicar, o WhatsApp abre com a mensagem pronta.</small>
+    </div>
+  </aside>
+
+
+
+
+  <div class="backdrop" id="backdrop"></div>
+
+
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
